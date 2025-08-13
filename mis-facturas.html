@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis facturas</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <!--Iconos-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="main-header__container">
+        <div class="main-header__logo">
+          <img
+            src="https://placehold.co/326x53"
+            alt="Ortodoncía Invisible Formación"
+          />
+          <h1 class="hidden">Ortodoncia Invisible Formacion</h1>
+        </div>
+
+        <div class="main-header__right">
+          <nav class="main-header__nav">
+            <ul>
+              <li class="active"><a href="#">Inicio</a></li>
+              <li><a href="#">Mis casos</a></li>
+              <li><a href="#">Mentorías</a></li>
+              <li><a href="#">Sesiones</a></li>
+              <li><a href="#">Academia</a></li>
+              <li><a href="#">Formaciones</a></li>
+              <li><a href="#">Comunidad</a></li>
+            </ul>
+          </nav>
+
+          <div class="main-header__profile">
+            <div class="main-header__divider"></div>
+            <span class="icon">👤</span>
+            <span class="text">Mi perfil</span>
+            <div class="main-header__avatar">
+              <span>N</span>
+              <div class="main-header__badge">2</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="breadcrumbs-bar">
+        <div class="page-width breadcrumbs-bar__container">
+          <nav class="breadcrumbs">
+            <a href="#"
+              ><span class="material-symbols-outlined">home</span> Inicio</a
+            >
+            <span class="divider">|</span>
+            <a href="#">Mi perfil</a>
+            <span class="divider">|</span>
+            <strong>Historial de facturación</strong>
+          </nav>
+
+          <div class="breadcrumbs-bar__actions">
+            <button class="outline-button outline-button--highlight">
+              Mi perfil
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="mis-facturas">
+        <div class="floating-card page-width">
+          <h2>Historial de facturación</h2>
+          <div class="order-history">
+            <div class="order-history__header">
+              <span>Número pedido</span>
+              <span>Servicio</span>
+              <span>Importe</span>
+              <span>Estado</span>
+              <span>Acciones</span>
+            </div>
+
+            <div class="order-history__item">
+              <div class="order-history__column">
+                <strong>Pedido #02897</strong>
+                <small>21/02/2025 20:32h</small>
+              </div>
+              <div class="order-history__column">
+                <strong>Planificación de Tratamiento</strong>
+                <small>50% descuento en planificaciones adicionales*</small>
+              </div>
+              <div class="order-history__column">
+                <strong>240,79 €</strong>
+                <small>199,00 €</small>
+              </div>
+              <div class="order-history__column">
+                <span class="order-history__status">Pago completado</span>
+              </div>
+              <div class="order-history__column order-history__actions">
+                <div class="buttons-row">
+                  <button class="outline-button outline-button--highlight">
+                    Ver caso
+                  </button>
+                  <button class="button highlight">Ver factura</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-history__item">
+              <div class="order-history__column">
+                <strong>Pedido #02897</strong>
+                <small>21/02/2025 20:32h</small>
+              </div>
+              <div class="order-history__column">
+                <strong>Planificación de Tratamiento</strong>
+                <small>50% descuento en planificaciones adicionales*</small>
+              </div>
+              <div class="order-history__column">
+                <strong>240,79 €</strong>
+                <small>199,00 €</small>
+              </div>
+              <div class="order-history__column">
+                <span class="order-history__status">Pago completado</span>
+              </div>
+              <div class="order-history__column order-history__actions">
+                <div class="buttons-row">
+                  <button class="outline-button outline-button--highlight">
+                    Ver caso
+                  </button>
+                  <button class="button highlight">Ver factura</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-history__item">
+              <div class="order-history__column">
+                <strong>Pedido #02897</strong>
+                <small>21/02/2025 20:32h</small>
+              </div>
+              <div class="order-history__column">
+                <strong>Planificación de Tratamiento</strong>
+                <small>50% descuento en planificaciones adicionales*</small>
+              </div>
+              <div class="order-history__column">
+                <strong>240,79 €</strong>
+                <small>199,00 €</small>
+              </div>
+              <div class="order-history__column">
+                <span class="order-history__status">Pago completado</span>
+              </div>
+              <div class="order-history__column order-history__actions">
+                <div class="buttons-row">
+                  <button class="outline-button outline-button--highlight">
+                    Ver caso
+                  </button>
+                  <button class="button highlight">Ver factura</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-history__item">
+              <div class="order-history__column">
+                <strong>Pedido #02897</strong>
+                <small>21/02/2025 20:32h</small>
+              </div>
+              <div class="order-history__column">
+                <strong>Planificación de Tratamiento</strong>
+                <small>50% descuento en planificaciones adicionales*</small>
+              </div>
+              <div class="order-history__column">
+                <strong>240,79 €</strong>
+                <small>199,00 €</small>
+              </div>
+              <div class="order-history__column">
+                <span class="order-history__status">Pago completado</span>
+              </div>
+              <div class="order-history__column order-history__actions">
+                <div class="buttons-row">
+                  <button class="outline-button outline-button--highlight">
+                    Ver caso
+                  </button>
+                  <button class="button highlight">Ver factura</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page-width site-footer__top">
+        <div class="site-footer__left">
+          <p>
+            Haz que lo complicado sea sencillo<br />
+            <strong>con Ortodoncia Invisible formación</strong>
+          </p>
+        </div>
+
+        <div class="site-footer__center">
+          <p class="site-footer__title">Contacto</p>
+          <div class="site-footer__center-info">
+            <div class="address">
+              <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+            </div>
+            <div class="contact">
+              <a href="tel:628655617">628 655 617</a><br /><a
+                href="mailto:info@oiformacion.com"
+                >info@oiformacion.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer__right">
+          <p class="site-footer__title">Síguenos</p>
+          <div class="site-footer__social">
+            <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+            <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="page-width site-footer__bottom">
+        <p>© 2025 Ortodoncia Invisible Formación</p>
+        <div class="site-footer__links">
+          <a href="#">Aviso Legal</a>
+          <a href="#">Condiciones Generales de Contratación</a>
+          <a href="#">Política de Cookies</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

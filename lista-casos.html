@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de casos</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <!--Iconos-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="main-header__container">
+        <div class="main-header__logo">
+          <img
+            src="https://placehold.co/326x53"
+            alt="Ortodoncía Invisible Formación"
+          />
+          <h1 class="hidden">Ortodoncia Invisible Formacion</h1>
+        </div>
+
+        <div class="main-header__right">
+          <nav class="main-header__nav">
+            <ul>
+              <li class="active"><a href="#">Inicio</a></li>
+              <li><a href="#">Mis casos</a></li>
+              <li><a href="#">Mentorías</a></li>
+              <li><a href="#">Sesiones</a></li>
+              <li><a href="#">Academia</a></li>
+              <li><a href="#">Formaciones</a></li>
+              <li><a href="#">Comunidad</a></li>
+            </ul>
+          </nav>
+
+          <div class="main-header__profile">
+            <div class="main-header__divider"></div>
+            <span class="icon">👤</span>
+            <span class="text">Mi perfil</span>
+            <div class="main-header__avatar">
+              <span>N</span>
+              <div class="main-header__badge">2</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="breadcrumbs-bar">
+        <div class="page-width breadcrumbs-bar__container">
+          <nav class="breadcrumbs">
+            <a href="#"
+              ><span class="material-symbols-outlined">home</span> Inicio</a
+            >
+            <span class="divider">|</span>
+            <strong>Listado de Casos</strong>
+          </nav>
+
+          <div class="filters__controls">
+            <div class="filters__cases">
+              <span>747 casos</span>
+            </div>
+            <div class="filters__pages">
+              Página <span class="current-page">1</span> de
+              <span class="total-pages">32</span>
+            </div>
+            <div class="filters__views">
+              <div class="filters__view">
+                <span class="material-symbols-outlined">grid_view</span>
+              </div>
+              <div class="filters__view active">
+                <span class="material-symbols-outlined">view_list</span>
+              </div>
+            </div>
+            <div class="breadcrumbs-bar__actions">
+              <button class="button highlight">+ Crear caso</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="case-filters">
+        <div class="page-width floating-card">
+          <div class="case-filters__top">
+            <div class="form-group">
+              <select class="select-input" id="codigo-caso">
+                <option>Código de caso</option>
+              </select>
+            </div>
+
+            <div class="case-filters__search">
+              <span class="material-symbols-outlined">search</span>
+              <input type="text" placeholder="Buscar" />
+            </div>
+          </div>
+
+          <div class="case-filters__bottom">
+            <div class="form-group">
+              <label for="estado">Estado</label>
+              <select class="select-input" id="estado">
+                <option>Todos</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tipo">Tipo</label>
+              <select class="select-input" id="tipo">
+                <option>Todos</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="edicion">Edición</label>
+              <select class="select-input" id="edicion">
+                <option>Todos</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="floating-card page-width case-table">
+        <div class="table-wrapper">
+          <table class="case-table__table">
+            <thead>
+              <tr>
+                <th>Nombre</th>
+                <th>ID</th>
+                <th>Referencia</th>
+                <th>Estado</th>
+                <th>Creado</th>
+                <th>Doctor</th>
+                <th>Edición</th>
+                <th>Tipo</th>
+                <th>Profesor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Montserrat Ayguade Rodriguez</td>
+                <td>28390276</td>
+                <td>CASO-250911</td>
+                <td><span class="tag tag--green">Abierto</span></td>
+                <td>2</td>
+                <td>Núria Sarget Rusca</td>
+                <td>Edición 32</td>
+                <td>
+                  <span class="case-type">
+                    <span class="case-type__dot purple"></span>
+                    Evaluación previa
+                  </span>
+                </td>
+                <td>Ángel</td>
+              </tr>
+              <tr>
+                <td>Montserrat Ayguade Rodriguez</td>
+                <td>28390276</td>
+                <td>CASO-250911</td>
+                <td><span class="tag tag--aqua">Asignado</span></td>
+                <td>0</td>
+                <td>Núria Sarget Rusca</td>
+                <td>Edición 32</td>
+                <td>
+                  <span class="case-type">
+                    <span class="case-type__dot dark"></span>
+                    General
+                  </span>
+                </td>
+                <td>Ángel</td>
+              </tr>
+              <tr class="case-table__row--closed">
+                <td>Montserrat Ayguade Rodriguez</td>
+                <td>28390276</td>
+                <td>CASO-250911</td>
+                <td><span class="tag tag--gray">Cerrado</span></td>
+                <td>2</td>
+                <td>Núria Sarget Rusca</td>
+                <td>Edición 27</td>
+                <td>
+                  <span class="case-type">
+                    <span class="case-type__dot blue"></span>
+                    Alumni
+                  </span>
+                </td>
+                <td>Ángel</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page-width site-footer__top">
+        <div class="site-footer__left">
+          <p>
+            Haz que lo complicado sea sencillo<br />
+            <strong>con Ortodoncia Invisible formación</strong>
+          </p>
+        </div>
+
+        <div class="site-footer__center">
+          <p class="site-footer__title">Contacto</p>
+          <div class="site-footer__center-info">
+            <div class="address">
+              <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+            </div>
+            <div class="contact">
+              <a href="tel:628655617">628 655 617</a><br /><a
+                href="mailto:info@oiformacion.com"
+                >info@oiformacion.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer__right">
+          <p class="site-footer__title">Síguenos</p>
+          <div class="site-footer__social">
+            <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+            <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="page-width site-footer__bottom">
+        <p>© 2025 Ortodoncia Invisible Formación</p>
+        <div class="site-footer__links">
+          <a href="#">Aviso Legal</a>
+          <a href="#">Condiciones Generales de Contratación</a>
+          <a href="#">Política de Cookies</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

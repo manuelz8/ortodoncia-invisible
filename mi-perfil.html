@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis casos</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <!--Iconos-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="main-header__container">
+        <div class="main-header__logo">
+          <img
+            src="https://placehold.co/326x53"
+            alt="Ortodoncía Invisible Formación"
+          />
+          <h1 class="hidden">Ortodoncia Invisible Formacion</h1>
+        </div>
+
+        <div class="main-header__right">
+          <nav class="main-header__nav">
+            <ul>
+              <li class="active"><a href="#">Inicio</a></li>
+              <li><a href="#">Mis casos</a></li>
+              <li><a href="#">Mentorías</a></li>
+              <li><a href="#">Sesiones</a></li>
+              <li><a href="#">Academia</a></li>
+              <li><a href="#">Formaciones</a></li>
+              <li><a href="#">Comunidad</a></li>
+            </ul>
+          </nav>
+
+          <div class="main-header__profile">
+            <div class="main-header__divider"></div>
+            <span class="icon">👤</span>
+            <span class="text">Mi perfil</span>
+            <div class="main-header__avatar">
+              <span>N</span>
+              <div class="main-header__badge">2</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="page-width user-settings">
+        <div class="user-settings__left">
+          <h2 class="user-settings__title">Ajustes de perfil</h2>
+          <h3 class="user-settings__subtitle">Foto de perfil</h3>
+          <div class="user-settings__photo">
+            <div class="user-settings__avatar">
+              <!-- Aquí va la imagen del perfil si está cargada -->
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png"
+                alt="Avatar"
+              />
+            </div>
+            <div class="user-settings__photo-upload">
+              <label class="user-settings__photo-label">Añadir foto</label>
+              <input type="file" class="user-settings__file-input" />
+            </div>
+          </div>
+
+          <h3 class="user-settings__subtitle">Detalles de usuario</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" placeholder="Carlos Moreno" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="carlos@fake250.com" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="text" id="telefono" placeholder="669188888" />
+            </div>
+            <div class="form-group">
+              <label for="clave">Contraseña</label>
+              <input
+                type="password"
+                id="clave"
+                placeholder="Clic aquí para cambiar"
+              />
+            </div>
+          </div>
+
+          <h3 class="user-settings__subtitle">Detalles de facturación</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" placeholder="Carlos Moreno" />
+            </div>
+            <div class="form-group">
+              <label for="nif">NIF/CIF</label>
+              <input type="text" id="nif" placeholder="Carlos Moreno" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="direccion">Dirección</label>
+            <input
+              type="text"
+              id="direccion"
+              placeholder="Carrer d'Aribau 205"
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cp">Código Postal</label>
+              <input type="text" id="cp" placeholder="08021" />
+            </div>
+            <div class="form-group">
+              <label for="ciudad">Ciudad</label>
+              <input type="text" id="ciudad" placeholder="Barcelona" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pais">País</label>
+              <input type="text" id="pais" placeholder="España" />
+            </div>
+            <div class="form-group">
+              <label for="provincia">Provincia</label>
+              <input type="text" id="provincia" placeholder="Barcelona" />
+            </div>
+          </div>
+
+          <h3 class="user-settings__subtitle">Marca de alineadores</h3>
+          <div class="form-group">
+            <label for="marca">Marca de alineador</label>
+            <select id="marca">
+              <option>Invisalign</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="usuario">Usuario</label>
+              <input
+                type="text"
+                id="usuario"
+                placeholder="nombre@invisalign.com"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contrasena-marca">Contraseña</label>
+              <input type="password" id="contrasena-marca" value="********" />
+            </div>
+          </div>
+
+          <button class="outline-button">+ Agregar nueva marca</button>
+
+          <p class="user-settings__note">
+            Las credenciales deben ser del personal del doctor o de datos
+            asociados al registro. Las credenciales deben mantenerse
+            actualizadas y se realizarán al uso profesional.
+          </p>
+
+          <button class="button">Guardar cambios</button>
+        </div>
+        <div class="user-settings__right">
+          <h2 class="user-settings__title">Panel de actividad</h2>
+          <div class="card-2 heading">
+            <div class="resume__info">
+              <div class="resume__icon bg-highlight">
+                <span
+                  class="material-symbols-outlined"
+                  style="color: white; font-size: 40px"
+                >
+                  person
+                </span>
+              </div>
+              <div class="resume__label">
+                <p class="onboarding-label-2">Nivel formativo</p>
+                <br />
+                <span class="onboarding-label">ONBOARDING</span>
+              </div>
+            </div>
+            <div class="resume__divider"></div>
+            <p class="onboarding-label-3">Inicia tu camino clínico</p>
+          </div>
+          <div class="heading-row">
+            <h3>Mis casos</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Comprar casos</a
+              >
+              <a href="" class="outline-button highlight-color">Añadir casos</a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info">
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Casos<br /><strong>Disponibles</strong></span
+              >
+            </div>
+            <div class="resume__info">
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Casos<br /><strong>En revisión</strong></span
+              >
+            </div>
+            <div class="resume__info">
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Casos con<br /><strong>Acción requerida</strong></span
+              >
+            </div>
+          </div>
+          <div class="heading-row">
+            <h3>Sesiones</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Añadir sesiones
+              </a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> chat_bubble </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Previstas</strong></span
+              >
+            </div>
+            <div class="resume__divider"></div>
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> mark_chat_read </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Completadas</strong></span
+              >
+            </div>
+          </div>
+          <div class="heading-row">
+            <h3>Mentorías</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Añadir sesiones
+              </a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> chat_bubble </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Previstas</strong></span
+              >
+            </div>
+            <div class="resume__divider"></div>
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> mark_chat_read </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Completadas</strong></span
+              >
+            </div>
+          </div>
+          <div class="heading-row">
+            <h3>Plan</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Añadir sesiones
+              </a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> chat_bubble </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Previstas</strong></span
+              >
+            </div>
+            <div class="resume__divider"></div>
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> mark_chat_read </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Completadas</strong></span
+              >
+            </div>
+          </div>
+          <div class="heading-row">
+            <h3>Formación</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Añadir sesiones
+              </a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> chat_bubble </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Previstas</strong></span
+              >
+            </div>
+            <div class="resume__divider"></div>
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> mark_chat_read </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Completadas</strong></span
+              >
+            </div>
+          </div>
+          <div class="heading-row">
+            <h3>Notificaciones</h3>
+            <div class="buttons-row">
+              <a href="" class="outline-button highlight-color"
+                >Añadir sesiones
+              </a>
+            </div>
+          </div>
+          <div class="card-2">
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> chat_bubble </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Previstas</strong></span
+              >
+            </div>
+            <div class="resume__divider"></div>
+            <div class="resume__info center">
+              <div class="resume__icon bg-blue">
+                <span class="material-symbols-outlined"> mark_chat_read </span>
+              </div>
+              <span class="resume__number">2</span>
+              <span class="resume__label"
+                >Sesiones<br /><strong>Completadas</strong></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="page-width site-footer__top">
+        <div class="site-footer__left">
+          <p>
+            Haz que lo complicado sea sencillo<br />
+            <strong>con Ortodoncia Invisible formación</strong>
+          </p>
+        </div>
+
+        <div class="site-footer__center">
+          <p class="site-footer__title">Contacto</p>
+          <div class="site-footer__center-info">
+            <div class="address">
+              <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+            </div>
+            <div class="contact">
+              <a href="tel:628655617">628 655 617</a><br /><a
+                href="mailto:info@oiformacion.com"
+                >info@oiformacion.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer__right">
+          <p class="site-footer__title">Síguenos</p>
+          <div class="site-footer__social">
+            <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+            <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="page-width site-footer__bottom">
+        <p>© 2025 Ortodoncia Invisible Formación</p>
+        <div class="site-footer__links">
+          <a href="#">Aviso Legal</a>
+          <a href="#">Condiciones Generales de Contratación</a>
+          <a href="#">Política de Cookies</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

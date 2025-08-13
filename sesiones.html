@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesiones</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <!--Iconos-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="main-header__container">
+            <div class="main-header__logo">
+                <img src="https://placehold.co/326x53" alt="Ortodoncía Invisible Formación" />
+                <h1 class="hidden">Ortodoncia Invisible Formacion</h1>
+            </div>
+
+            <div class="main-header__right">
+                <nav class="main-header__nav">
+                    <ul>
+                        <li class="active"><a href="#">Inicio</a></li>
+                        <li><a href="#">Mis casos</a></li>
+                        <li><a href="#">Mentorías</a></li>
+                        <li><a href="#">Sesiones</a></li>
+                        <li><a href="#">Academia</a></li>
+                        <li><a href="#">Formaciones</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                    </ul>
+                </nav>
+
+                <div class="main-header__profile">
+                    <div class="main-header__divider"></div>
+                    <span class="icon">👤</span>
+                    <span class="text">Mi perfil</span>
+                    <div class="main-header__avatar">
+                        <span>N</span>
+                        <div class="main-header__badge">2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="breadcrumbs-bar">
+            <div class="page-width breadcrumbs-bar__container">
+                <nav class="breadcrumbs">
+                    <a href="#"><span class="material-symbols-outlined">home</span> Inicio</a>
+                    <span class="divider">|</span>
+                    <strong>Sesiones</strong>
+                </nav>
+
+                <div class="breadcrumbs-bar__actions">
+                    <button class="outline-button outline-button--highlight">Mis asistencias</button>
+                </div>
+            </div>
+        </section>
+        <section class="resume">
+            <div class="page-width resume__container">
+                <div class="resume__left">
+                    <h2 class="main-title">Sesiones con expertos para ti</h2>
+                    <p>
+                        Hacemos sesiones <strong>en directo online o fisicamente</strong>
+                        cada mes
+                    </p>
+                </div>
+
+                <div class="resume__center">
+                    <div class="resume__item">
+                        <div class="resume__icon bg-blue"><img src="https://placehold.co/23x22" alt="Casos" /></div>
+                        <div class="resume__info">
+                            <span class="resume__number">1</span>
+                            <span class="resume__label"><strong>Sesiones</strong>disponibles este mes</span>
+                        </div>
+                        <a class="outline-button">Adquirir sesiones</a>
+                    </div>
+
+                    <div class="resume__divider"></div>
+
+                    <div class="resume__item">
+                        <div class="resume__icon bg-blue"><img src="https://placehold.co/23x22" alt="Revisión" /></div>
+                        <div class="resume__info">
+                            <span class="resume__number">2</span>
+                            <span class="resume__label"><strong>Sesiones</strong> completadas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="filters">
+            <div class="page-width filters__container">
+                <h2 class="filters__title">Calendario de sesiones</h2>
+
+                <div class="filters__controls">
+                    <div class="filters__group">
+                        <select id="filter-category" class="filters__select">
+                            <option>Todas las promociones</option>
+                            <option>Mentorías</option>
+                        </select>
+                    </div>
+
+                    <div class="filters__views">
+                        <div class="filters__view active">
+                            <span class="material-symbols-outlined">grid_view</span>
+                        </div>
+                        <div class="filters__view">
+                            <span class="material-symbols-outlined">view_list</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="cases">
+            <div class="section__title page-width">
+                <h2>Sesiones planificadas</h2>
+                <div class="section__title-divider"></div>
+            </div>
+            <div class="page-width grid-1">
+                <!-- Caso 1 -->
+                <div class="case-card">
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión alumni</span>
+                    </div>
+                    <span class="case-card__mentoria">
+                        <h3>21.05.2025</h3>
+                        <p>12:00h</p>
+                    </span>
+                    <span class="case-card__mentoria-details">
+                        <p>Caso vinculado</p>
+                    </span>
+                    <a href="#" class="outline-button">Ver ficha sesion</a>
+                </div>
+
+                <!-- Nuevo caso -->
+                <div class="case-card case-card--new">
+                    <span class="plus">+</span>
+                    <p>Ver sesiones alumni</p>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <div class="page-width site-footer__top">
+                <div class="site-footer__left">
+                    <p>
+                        Haz que lo complicado sea sencillo<br />
+                        <strong>con Ortodoncia Invisible formación</strong>
+                    </p>
+                </div>
+
+                <div class="site-footer__center">
+                    <p class="site-footer__title">Contacto</p>
+                    <div class="site-footer__center-info">
+                        <div class="address">
+                            <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+                        </div>
+                        <div class="contact">
+                            <a href="tel:628655617">628 655 617</a><br /><a
+                                href="mailto:info@oiformacion.com">info@oiformacion.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="site-footer__right">
+                    <p class="site-footer__title">Síguenos</p>
+                    <div class="site-footer__social">
+                        <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+                        <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr />
+
+            <div class="page-width site-footer__bottom">
+                <p>© 2025 Ortodoncia Invisible Formación</p>
+                <div class="site-footer__links">
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Condiciones Generales de Contratación</a>
+                    <a href="#">Política de Cookies</a>
+                    <a href="#">Política de Privacidad</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+</body>
+
+</html>
