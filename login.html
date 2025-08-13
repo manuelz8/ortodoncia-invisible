@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesion</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <!--Iconos-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+</head>
+
+<body>
+    <main class="login">
+        <img src="./assets/login-bg.jpg" alt="Background Image" class="background-img">
+        <section class="page-width login-container">
+            <div class="form-box">
+                <img class="logo" src="./assets/oif.png" alt="OIF Logo">
+                <div class="form-box__form">
+                    <h1 class="form-box__title">Acceder</h1>
+                    <div class="form-box__subtitle">Aun no tienes cuenta?<a href="#">Registrate aqui</a></div>
+                    <form class="login-form">
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="Introduce tu email" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Contraseña</label>
+                            <input type="password" id="password" placeholder="Introduce tu contraseña" required />
+                        </div>
+
+                        <button type="submit" class="button">Acceder</button>
+                    </form>
+                    <a href="#">¿Has olvidado tu contraseña?</a>
+                </div>
+                <div class="back-to-index">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                    <a href="#">Volver al sitio web</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="page-width site-footer__top">
+            <div class="site-footer__left">
+                <p>
+                    Haz que lo complicado sea sencillo<br />
+                    <strong>con Ortodoncia Invisible formación</strong>
+                </p>
+            </div>
+
+            <div class="site-footer__center">
+                <p class="site-footer__title">Contacto</p>
+                <div class="site-footer__center-info">
+                    <div class="address">
+                        <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+                    </div>
+                    <div class="contact">
+                        <a href="tel:628655617">628 655 617</a><br /><a
+                            href="mailto:info@oiformacion.com">info@oiformacion.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="site-footer__right">
+                <p class="site-footer__title">Síguenos</p>
+                <div class="site-footer__social">
+                    <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+                    <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+                </div>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="page-width site-footer__bottom">
+            <p>© 2025 Ortodoncia Invisible Formación</p>
+            <div class="site-footer__links">
+                <a href="#">Aviso Legal</a>
+                <a href="#">Condiciones Generales de Contratación</a>
+                <a href="#">Política de Cookies</a>
+                <a href="#">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

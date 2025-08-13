@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis casos</title>
+    <link rel="stylesheet" href="./styles/style.css">
+    <!--Iconos-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+    <header class="main-header">
+        <div class="main-header__container">
+            <div class="main-header__logo">
+            <img src="https://placehold.co/326x53" alt="Ortodoncía Invisible Formación" />
+            <h1 class="hidden">Ortodoncia Invisible Formacion</h1>
+            </div>
+
+            <div class="main-header__right">
+                <nav class="main-header__nav">
+                    <ul>
+                        <li class="active"><a href="#">Inicio</a></li>
+                        <li><a href="#">Mis casos</a></li>
+                        <li><a href="#">Mentorías</a></li>
+                        <li><a href="#">Sesiones</a></li>
+                        <li><a href="#">Academia</a></li>
+                        <li><a href="#">Formaciones</a></li>
+                        <li><a href="#">Comunidad</a></li>
+                    </ul>
+                </nav>
+
+                <div class="main-header__profile">
+                <div class="main-header__divider"></div>
+                <span class="icon">👤</span>
+                <span class="text">Mi perfil</span>
+                <div class="main-header__avatar">
+                    <span>N</span>
+                    <div class="main-header__badge">2</div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="resume">
+            <div class="page-width resume__container">
+                <div class="resume__left">
+                <h2 class="main-title">Resuelve tus dudas</h2>
+                <p>
+                    Nuestro equipo profesional<br />
+                    <strong>trabajará tu caso particularmente.</strong>
+                </p>
+                </div>
+
+                <div class="resume__center">
+                <div class="resume__item">
+                    <div class="resume__icon bg-blue"><img src="https://placehold.co/23x22" alt="Casos" /></div>
+                    <div class="resume__info">
+                        <span class="resume__number">2</span>
+                        <span class="resume__label">Casos <strong>disponibles</strong></span>
+                    </div>
+                    <a class="outline-button">Comprar casos</a>
+                </div>
+
+                <div class="resume__divider"></div>
+
+                <div class="resume__item">
+                    <div class="resume__icon bg-light-blue"><img src="https://placehold.co/23x22" alt="Revisión" /></div>
+                    <div class="resume__info">
+                    <span class="resume__number">4</span>
+                    <span class="resume__label">Casos <strong>en revisión</strong></span>
+                    </div>
+                </div>
+
+                <div class="resume__divider"></div>
+
+                <div class="resume__item">
+                    <div class="resume__icon bg-orange"><span class="material-symbols-outlined">warning</span></div>
+                    <div class="resume__info">
+                    <span class="resume__number">2</span>
+                    <span class="resume__label">Casos con <strong>acción requerida</strong></span>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+        <section class="filters">
+            <div class="page-width filters__container">
+                <h2 class="filters__title">Casos activos</h2>
+
+                <div class="filters__controls">
+                <div class="filters__group">
+                    <label for="filter-category">Filtrar por</label>
+                    <select id="filter-category" class="filters__select">
+                    <option>Sesiones 1:1</option>
+                    <option>Mentorías</option>
+                    </select>
+                </div>
+
+                <div class="filters__group">
+                    <label for="filter-order">Ordenar por</label>
+                    <select id="filter-order" class="filters__select">
+                    <option>Fecha</option>
+                    <option>Estado</option>
+                    </select>
+                </div>
+
+                <div class="filters__views">
+                    <div class="filters__view active">
+                        <span class="material-symbols-outlined">grid_view</span>
+                    </div>
+                    <div class="filters__view">
+                        <span class="material-symbols-outlined">view_list</span>
+                    </div>
+                </div>
+
+                <button class="filters__new-case">+ Nuevo caso</button>
+                </div>
+            </div>
+        </section>
+        <section class="cases">
+            <div class="page-width grid-1">
+                <!-- Caso 1 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag orange">Acción requerida</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag green">En revisión</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 3 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag green">En revisión</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 4 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag green">En revisión</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 5 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag green">En revisión</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nuevo caso -->
+                <div class="case-card case-card--new">
+                <span class="plus">+</span>
+                <p>Nuevo caso</p>
+                </div>
+            </div>
+        </section>
+        <section class="cases archivados">
+            <div class="section__title page-width">
+                <h2>Casos archivados</h2>
+                <div class="section__title-divider"></div>
+            </div>
+            <div class="page-width grid-1">
+                <!-- Caso 1 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag archived">Archivado</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="case-card">
+                    <h3>Nombre del paciente</h3>
+                    <div class="case-card__header">
+                        <span class="tag blue">Sesión 1:1</span>
+                        <span class="tag archived">Archivado</span>
+                    </div>
+                    <div class="details">
+                        <div class="details__item">
+                            <span class="label">Ref. Caso</span>
+                            <span class="info">250911</span>
+                        </div>
+                        <div class="details__item">
+                            <span class="label">Fecha</span>
+                            <span class="info">21.02.2025</span>
+                        </div>
+                    </div>
+                    <div class="user">
+                        <div class="user__img">
+                            <img src="./assets/person.svg" alt="Person">
+                        </div>
+                        <div class="user__info">
+                            <span class="label">Clinico Ortho</span>
+                            <span class="info">Núria Sarget Rusca</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <div class="page-width site-footer__top">
+                <div class="site-footer__left">
+                <p>
+                    Haz que lo complicado sea sencillo<br />
+                    <strong>con Ortodoncia Invisible formación</strong>
+                </p>
+                </div>
+
+                <div class="site-footer__center">
+                    <p class="site-footer__title">Contacto</p>
+                    <div class="site-footer__center-info">
+                        <div class="address">
+                            <p>Av. Diagonal 356, 08013<br />Barcelona</p>
+                        </div>
+                        <div class="contact">
+                            <a href="tel:628655617">628 655 617</a><br /><a href="mailto:info@oiformacion.com">info@oiformacion.com</a>
+                        </div>
+                    </div>               
+                </div>
+
+                <div class="site-footer__right">
+                <p class="site-footer__title">Síguenos</p>
+                <div class="site-footer__social">
+                    <a href="#"><img src="icon-instagram.svg" alt="Instagram" /></a>
+                    <a href="#"><img src="icon-youtube.svg" alt="YouTube" /></a>
+                </div>
+                </div>
+            </div>
+
+            <hr/>
+
+            <div class="page-width site-footer__bottom">
+                <p>© 2025 Ortodoncia Invisible Formación</p>
+                <div class="site-footer__links">
+                <a href="#">Aviso Legal</a>
+                <a href="#">Condiciones Generales de Contratación</a>
+                <a href="#">Política de Cookies</a>
+                <a href="#">Política de Privacidad</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>
